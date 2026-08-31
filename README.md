@@ -1,9 +1,11 @@
+
+
 # Melting_point_predictor_NN_Regression
 
-*Further details provided in the documentation within the melting.py file.*
+*Further details provided in the documentation within the molten.py file.*
 
 ## Project
-This is a melting point temperature predictor I built in Python using the Pytorch library and NumPy as well as Pandas Python packages. All data preprocessing, model architecture, checkpoints, as well as predictions are within the melting.py file. The model receives padded, normalized, and integerized SMILES strings as input to output a predicted melting point. The dataset consists of a couple thousand labeled datapoints in a csv file format.
+This is a melting point temperature predictor I built in Python using the Pytorch library and NumPy as well as Pandas Python packages. All data preprocessing, model architecture, checkpoints, as well as predictions are within the molten.py file. The model receives padded, normalized, and integerized SMILES strings as input to output a predicted melting point. The dataset consists of a couple thousand labeled datapoints in a csv file format.
 
 ## Article
 Here's a brief article summarizing my inspiration, intention, and execution, as well as a look into potential applications.
